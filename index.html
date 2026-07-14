@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlassMorph Pro Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div class="calculator-container">
+        <div class="theme-toggle">
+            <span id="theme-label">Cyberpunk Mode</span>
+            <label class="switch">
+                <input type="checkbox" id="theme-checkbox">
+                <span class="slider round"></span>
+            </label>
+        </div>
+
+        <div class="history-box" id="history-display">No history yet</div>
+
+        <div class="screen-wrapper">
+            <div class="expression" id="expression-display"></div>
+            <div class="main-display" id="main-display">0</div>
+        </div>
+
+        <div class="buttons-grid">
+            <button class="btn action-btn" data-type="clear">AC</button>
+            <button class="btn action-btn" data-type="delete">DEL</button>
+            <button class="btn operator-btn" data-val="%">%</button>
+            <button class="btn operator-btn" data-val="/">÷</button>
+
+            <button class="btn num-btn" data-val="7">7</button>
+            <button class="btn num-btn" data-val="8">8</button>
+            <button class="btn num-btn" data-val="9">9</button>
+            <button class="btn operator-btn" data-val="*">×</button>
+
+            <button class="btn num-btn" data-val="4">4</button>
+            <button class="btn num-btn" data-val="5">5</button>
+            <button class="btn num-btn" data-val="6">6</button>
+            <button class="btn operator-btn" data-val="-">−</button>
+
+            <button class="btn num-btn" data-val="1">1</button>
+            <button class="btn num-btn" data-val="2">2</button>
+            <button class="btn num-btn" data-val="3">3</button>
+            <button class="btn operator-btn" data-val="+">+</button>
+
+            <button class="btn num-btn zero" data-val="0">0</button>
+            <button class="btn num-btn" data-val=".">.</button>
+            <button class="btn equals-btn" data-type="equal">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
